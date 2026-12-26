@@ -1,0 +1,163 @@
+event,date,place,athlete
+Olympia 2021,2021-10-09,1,Mamdouh Elssbiay
+Olympia 2021,2021-10-09,2,Brandon Curry
+Olympia 2021,2021-10-09,3,Hadi Choopan
+Olympia 2021,2021-10-09,4,Hunter Labrada
+Olympia 2021,2021-10-09,5,Nick Walker
+Olympia 2021,2021-10-09,6,William Bonac
+Olympia 2021,2021-10-09,7,Iain Valliere
+Olympia 2021,2021-10-09,8,Justin Rodriguez
+Arnold 2022,2022-03-05,1,Brandon Curry
+Arnold 2022,2022-03-05,2,William Bonac
+Arnold 2022,2022-03-05,3,Steve Kuclo
+Arnold 2022,2022-03-05,4,Samson Dauda
+Arnold 2022,2022-03-05,5,Justin Rodriguez
+Arnold 2022,2022-03-05,6,Brett Wilkin
+Olympia 2022,2022-12-17,1,Hadi Choopan
+Olympia 2022,2022-12-17,2,Derek Lunsford
+Olympia 2022,2022-12-17,3,Nick Walker
+Olympia 2022,2022-12-17,4,Brandon Curry
+Olympia 2022,2022-12-17,5,Mamdouh Elssbiay
+Olympia 2022,2022-12-17,6,Samson Dauda
+Olympia 2022,2022-12-17,7,Hunter Labrada
+Olympia 2022,2022-12-17,8,Andrew Jacked
+Olympia 2022,2022-12-17,9,William Bonac
+Olympia 2022,2022-12-17,10,Rafael Brandao
+Olympia 2022,2022-12-17,11,Iain Valliere
+Olympia 2022,2022-12-17,12,Michal Krizanek
+Olympia 2022,2022-12-17,13,Patrick Johnson
+Olympia 2022,2022-12-17,14,Charles Griffen
+Olympia 2022,2022-12-17,15,Justin Rodriguez
+Olympia 2022,2022-12-17,tied,James Hollingshead
+Olympia 2022,2022-12-17,tied,Mohammad Alnsoor
+Olympia 2022,2022-12-17,tied,Blessing Awodibu
+Olympia 2022,2022-12-17,tied,Vitor Boff
+Olympia 2022,2022-12-17,tied,Tonio Burton
+Olympia 2022,2022-12-17,tied,Theo Leguerrier
+Olympia 2022,2022-12-17,tied,Andrea Muzi
+Olympia 2022,2022-12-17,tied,Andrea Presti
+Olympia 2022,2022-12-17,tied,Mohamed Shaaban
+Olympia 2022,2022-12-17,tied,Vladyslav Sukhoruchko
+Olympia 2022,2022-12-17,tied,Joel Thomas
+Olympia 2022,2022-12-17,tied,Antoine Vaillant
+Olympia 2022,2022-12-17,tied,Akim Williams
+Arnold 2023,2023-03-04,1,Samson Dauda
+Arnold 2023,2023-03-04,2,Nick Walker
+Arnold 2023,2023-03-04,3,Andrew Jacked
+Arnold 2023,2023-03-04,4,Mamdouh Elssbiay
+Arnold 2023,2023-03-04,5,Shaun Clarida
+Arnold 2023,2023-03-04,6,Akim Williams
+Olympia 2023,2023-11-04,1,Derek Lunsford
+Olympia 2023,2023-11-04,2,Hadi Choopan
+Olympia 2023,2023-11-04,3,Samson Dauda
+Olympia 2023,2023-11-04,4,Brandon Curry
+Olympia 2023,2023-11-04,5,Andrew Jacked
+Olympia 2023,2023-11-04,6,Hunter Labrada
+Olympia 2023,2023-11-04,7,Michal Krizanek
+Olympia 2023,2023-11-04,8,Tonio Burton
+Olympia 2023,2023-11-04,9,Regan Grimes
+Olympia 2023,2023-11-04,10,Charles Griffen
+Arnold 2024,2024-03-02,1,Hadi Choopan
+Arnold 2024,2024-03-02,2,Samson Dauda
+Arnold 2024,2024-03-02,3,Rafael Brandao
+Arnold 2024,2024-03-02,4,Jonathan DeLaRosa
+Arnold 2024,2024-03-02,5,James Hollingshead
+Arnold 2024,2024-03-02,6,Akim Williams
+Arnold 2024,2024-03-02,7,Antoine Vaillant
+Arnold 2024,2024-03-02,8,Justin Rodriguez
+Arnold 2024,2024-03-02,9,Horse de Angelis
+Olympia 2024,2024-10-12,1,Samson Dauda
+Olympia 2024,2024-10-12,2,Hadi Choopan
+Olympia 2024,2024-10-12,3,Derek Lunsford
+Olympia 2024,2024-10-12,4,Martin Fitzwater
+Olympia 2024,2024-10-12,5,Andrew Jacked
+Olympia 2024,2024-10-12,6,Hunter Labrada
+Olympia 2024,2024-10-12,7,Brandon Curry
+Arnold 2025,2025-03-01,1,Derek Lunsford
+Arnold 2025,2025-03-01,2,Samson Dauda
+Arnold 2025,2025-03-01,3,Andrew Jacked
+Arnold 2025,2025-03-01,4,Brandon Curry
+Arnold 2025,2025-03-01,5,William Bonac
+Arnold 2025,2025-03-01,6,Akim Williams
+Olympia 2025,2025-10-11,1,Derek Lunsford
+Olympia 2025,2025-10-11,2,Hadi Choopan
+Olympia 2025,2025-10-11,3,Andrew Jacked
+Olympia 2025,2025-10-11,4,Samson Dauda
+Olympia 2025,2025-10-11,5,Martin Fitzwater
+Olympia 2025,2025-10-11,6,Nick Walker
+Olympia 2025,2025-10-11,7,Brandon Curry
+Olympia 2025,2025-10-11,8,Tonio Burton
+Olympia 2025,2025-10-11,9,William Bonac
+Olympia 2025,2025-10-11,10,Vitalii Ugolnikov
+Olympia 2025,2025-10-11,11,Behrooz Tabani
+Olympia 2025,2025-10-11,12,Jordan Hutchinson
+Olympia 2025,2025-10-11,13,Urs Kalecinski
+Olympia 2025,2025-10-11,14,Regan Grimes
+Olympia 2025,2025-10-11,15,Rubiel Mosquera
+Olympia 2025,2025-10-11,tied,Sasan Heirati
+Olympia 2025,2025-10-11,tied,Chenglong Shen
+Olympia 2025,2025-10-11,tied,Dorian Haywood
+Olympia 2025,2025-10-11,tied,Akim Williams
+Olympia 2025,2025-10-11,tied,Brett Wilkin
+Arnold 2026,2026-03-07,1,Andrew Jacked
+Arnold 2026,2026-03-07,2,Nick Walker
+Arnold 2026,2026-03-07,3,Hadi Choopan
+Arnold 2026,2026-03-07,4,Martin Fitzwater
+Arnold 2026,2026-03-07,5,Brandon Curry
+Arnold 2026,2026-03-07,6,Rafael Brandao
+Arnold 2026,2026-03-07,7,Mohamed Foda
+Arnold 2026,2026-03-07,8,Akim Williams
+Arnold 2026,2026-03-07,9,Hassan Mostafa
+Arnold 2026,2026-03-07,10,Anthony Williams
+Detroit Pro 2026,2026-03-14,1,Mohamed Foda
+Detroit Pro 2026,2026-03-14,2,Blessing Awodibu
+Detroit Pro 2026,2026-03-14,3,Elias McCall
+Detroit Pro 2026,2026-03-14,4,Patrick Moore
+Detroit Pro 2026,2026-03-14,5,Christopher Miller
+Detroit Pro 2026,2026-03-14,6,Nathan Epler
+Detroit Pro 2026,2026-03-14,7,Chris Jones
+Arnold UK 2026,2026-03-27,1,Andrew Jacked
+Arnold UK 2026,2026-03-27,2,Brandon Curry
+Arnold UK 2026,2026-03-27,3,Patrick Moore
+Arnold UK 2026,2026-03-27,4,Martin Fitzwater
+Arnold UK 2026,2026-03-27,5,Blessing Awodibu
+Arnold UK 2026,2026-03-27,6,Akim Williams
+Arnold UK 2026,2026-03-27,7,Abou Konate
+Arnold UK 2026,2026-03-27,8,Hassan Mostafa
+Pittsburgh Pro 2026,2026-05-16,1,Michal Krizanek
+Pittsburgh Pro 2026,2026-05-16,2,Tonio Burton
+Pittsburgh Pro 2026,2026-05-16,3,Brandon Curry
+Pittsburgh Pro 2026,2026-05-16,4,Sasan Heirati
+Pittsburgh Pro 2026,2026-05-16,5,Blessing Awodibu
+Pittsburgh Pro 2026,2026-05-16,6,Rafael Brandao
+Pittsburgh Pro 2026,2026-05-16,7,Wellington Baptista
+Pittsburgh Pro 2026,2026-05-16,8,Christopher Miller
+Pittsburgh Pro 2026,2026-05-16,9,Ronald Gordon
+Pittsburgh Pro 2026,2026-05-16,10,Patrick Moore
+Pittsburgh Pro 2026,2026-05-16,11,Nathan Epler
+Pittsburgh Pro 2026,2026-05-16,12,Oluwatobi Ishola
+Toronto Pro 2026,2026-06-06,1,Quinton Eriya
+Toronto Pro 2026,2026-06-06,2,Eric Wood
+Toronto Pro 2026,2026-06-06,3,Blessing Awodibu
+Olympia 2026,2026-09-26,1,Nick Walker
+Olympia 2026,2026-09-26,2,Samson Dauda
+Olympia 2026,2026-09-26,3,Derek Lunsford
+Olympia 2026,2026-09-26,4,Andrew Jacked
+Olympia 2026,2026-09-26,5,Tonio Burton
+Olympia 2026,2026-09-26,6,Michal Krizanek
+Olympia 2026,2026-09-26,7,Regan Grimes
+Olympia 2026,2026-09-26,8,Behrooz Tabani
+Olympia 2026,2026-09-26,9,Brandon Curry
+Olympia 2026,2026-09-26,10,James Hollingshead
+Olympia 2026,2026-09-26,11,Jordan Hutchinson
+Olympia 2026,2026-09-26,12,Martin Fitzwater
+Olympia 2026,2026-09-26,13,Leandro Sencini Peres
+Olympia 2026,2026-09-26,14,Edward Kargbo
+Olympia 2026,2026-09-26,15,Sasan Heirati
+Olympia 2026,2026-09-26,tied,Mohamed Foda
+Olympia 2026,2026-09-26,tied,William Bonac
+Olympia 2026,2026-09-26,tied,Quinton Eriya
+Olympia 2026,2026-09-26,tied,Damian Kuffel
+Olympia 2026,2026-09-26,tied,Sergei Danilov
+Olympia 2026,2026-09-26,tied,Patrick Moore
+Olympia 2026,2026-09-26,tied,Andrea Presti
